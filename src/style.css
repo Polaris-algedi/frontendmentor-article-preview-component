@@ -37,6 +37,9 @@
   --card-mobile-width: 20.438rem; /* 327px */
   --card-desktop-width-1: 33.75rem; /* 540px */
 
+  /* Card header dimensions */
+  --card-header-mobile-height: 12.5rem; /* 200px */
+
   /* Profile image dimensions */
   --image-mobile-width: 2.5rem; /* 40px */
   --image-mobile-height: 2.5rem; /* 40px */
@@ -53,10 +56,23 @@
 body {
   font-family: var(--font-family);
   font-size: var(--font-size-base);
-  color: var(--grey-500);
-  background-color: var(--grey-100);
+  color: var(--very-dark-grayish-blue);
+  background-color: var(--light-grayish-blue);
   min-height: 100vh;
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.card {
+  width: var(--card-mobile-width);
+  background-color: white;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.card-header img {
+  width: 100%;
+  height: auto;
 }
