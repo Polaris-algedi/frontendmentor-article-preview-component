@@ -24,6 +24,7 @@
   --font-size-lg: 1rem; /* 16px */
 
   /* Spacing */
+  --spacing-0: 0.75rem; /* 12px */
   --spacing-1: 1rem; /* 16px */
   --spacing-2: 1.25rem; /* 20px */
   --spacing-3: 2rem; /* 32px */
@@ -94,7 +95,7 @@ body {
   font-size: var(--font-size-lg);
   font-weight: var(--font-weight-semibold);
   color: var(--very-dark-grayish-blue);
-  margin-block-end: var(--spacing-1);
+  margin-block-end: var(--spacing-0);
   letter-spacing: 0.02em;
 }
 
