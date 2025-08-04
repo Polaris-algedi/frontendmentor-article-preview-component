@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Frontend Mentor | Article preview component</title>
     <link rel="stylesheet" href="src/style.css" />
+    <script src="src/script.js" defer></script>
   </head>
   <body>
     <article class="card">
@@ -28,32 +29,41 @@
         </p>
       </main>
       <footer class="card-footer">
-        <img
-          class="avatar"
-          src="/images/avatar-michelle.jpg"
-          alt="Avatar of Michelle Appleton"
-        />
-        <div class="author-info">
-          <p class="author-name">Michelle Appleton</p>
-          <p class="publish-date">28 Jun 2020</p>
+        <div class="author-section">
+          <img
+            class="avatar"
+            src="/images/avatar-michelle.jpg"
+            alt="Avatar of Michelle Appleton"
+          />
+          <div class="author-info">
+            <p class="author-name">Michelle Appleton</p>
+            <p class="publish-date">28 Jun 2020</p>
+          </div>
         </div>
 
-        <nav class="share-options">
-          Share
-          <button class="share-option">
-            <img src="/images/icon-facebook.svg" alt="Facebook icon" />
-          </button>
-          <button class="share-option">
-            <img src="/images/icon-twitter.svg" alt="Twitter icon" />
-          </button>
-          <button class="share-option">
-            <img src="/images/icon-pinterest.svg" alt="Pinterest icon" />
-          </button>
-        </nav>
+        <div class="share-section">
+          <nav class="share-options" aria-label="Social media sharing options">
+            <span class="share-label">Share</span>
+            <a href="#" class="share-option" aria-label="Share on Facebook">
+              <img src="/images/icon-facebook.svg" alt="" />
+            </a>
+            <a href="#" class="share-option" aria-label="Share on Twitter">
+              <img src="/images/icon-twitter.svg" alt="" />
+            </a>
+            <a href="#" class="share-option" aria-label="Share on Pinterest">
+              <img src="/images/icon-pinterest.svg" alt="" />
+            </a>
+          </nav>
 
-        <button class="share-button">
-          <img src="/images/icon-share.svg" alt="Share icon" />
-        </button>
+          <button
+            class="share-button"
+            type="button"
+            aria-label="Toggle share options"
+            aria-expanded="false"
+          >
+            <img src="/images/icon-share.svg" alt="" />
+          </button>
+        </div>
       </footer>
     </article>
   </body>
