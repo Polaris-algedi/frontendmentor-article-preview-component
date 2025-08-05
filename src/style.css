@@ -141,7 +141,6 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  width: 100%;
 }
 
 .share-options {
@@ -163,15 +162,25 @@ body {
 }
 
 /* active state */
-.author-section {
+.card-footer.active .author-section {
   display: none;
 }
 
-.share-options {
+.card-footer.active .share-section {
+  width: 100%; /* Ensure the share section takes full width */
+}
+
+.card-footer.active .share-options {
   display: flex;
   gap: var(--spacing-1);
 }
-.card-footer {
+
+.share-label {
+  text-transform: uppercase;
+  color: var(--desaturated-dark-blue);
+  letter-spacing: 0.38em;
+}
+.card-footer.active {
   background-color: var(--very-dark-grayish-blue);
 }
 .share-option {
@@ -182,5 +191,12 @@ body {
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  transition: all 0.3s ease;
+}
+
+.share-button.active {
+  background-color: var(--desaturated-dark-blue);
+}
+
+.share-button.active img {
+  filter: brightness(0) invert(1); /* Make the icon white */
 }
